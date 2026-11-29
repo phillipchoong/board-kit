@@ -4,6 +4,10 @@ All notable changes to board-kit are recorded here. The version and this file
 are only ever changed by `version-bump.yml` on merge to `main`; a task branch
 adds a fragment under `.changes/` instead.
 
+## [0.1.9] - 2026-11-29
+
+- Security: upgrade dev dependency `happy-dom` to 21.0.4 (GHSA-834v-8h66-3h79, GHSA-c8p4-j97h-3vg8).
+
 ## [0.1.8] - 2026-11-25
 
 ### Fixed
