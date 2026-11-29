@@ -1,0 +1,1 @@
+- Security: upgrade dev dependency `happy-dom` to 21.0.4 (GHSA-834v-8h66-3h79, GHSA-c8p4-j97h-3vg8).
