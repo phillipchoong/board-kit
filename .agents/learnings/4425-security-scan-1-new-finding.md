@@ -1,1 +1,0 @@
-- js-beautify pins `glob ^10`, so `npm audit fix` cannot lift it; an `overrides` entry (`glob: ^15.0.3`) did, and tests/build stayed green. Use `npx -y npm@11` for the lock regen (npm 10.9 crashes here).

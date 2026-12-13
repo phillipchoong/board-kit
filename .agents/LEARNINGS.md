@@ -46,3 +46,8 @@ it in on merge.
 
 - `npm audit fix` / `npm update` crash on npm 10.9 here with `Cannot read properties of null (reading 'edgesOut')` (peer-set bug). `npx -y npm@11 audit fix` works. Cost: the first attempts burn minutes.
 
+
+<!-- folded 2026-12-13 from .agents/learnings/4425-security-scan-1-new-finding.md -->
+
+- js-beautify pins `glob ^10`, so `npm audit fix` cannot lift it; an `overrides` entry (`glob: ^15.0.3`) did, and tests/build stayed green. Use `npx -y npm@11` for the lock regen (npm 10.9 crashes here).
+
