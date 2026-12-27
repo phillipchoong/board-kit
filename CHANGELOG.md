@@ -4,6 +4,12 @@ All notable changes to board-kit are recorded here. The version and this file
 are only ever changed by `version-bump.yml` on merge to `main`; a task branch
 adds a fragment under `.changes/` instead.
 
+## [0.1.11] - 2026-12-27
+
+### Security
+
+- Lift the dev dependency `ws` to 8.23.4 (GHSA-37g9-w4hg-h9qr).
+
 ## [0.1.10] - 2026-12-13
 
 ## [0.1.9] - 2026-11-29
